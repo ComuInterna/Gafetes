@@ -881,3 +881,15 @@ body {
 }
 
 .template-row { display: flex; justify-content: flex-start; margin: -12px 0 28px; }
+
+.editor { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 28px; }
+.editor summary { padding: 16px 22px; cursor: pointer; font-weight: 600; }
+.editor-body { display: flex; flex-wrap: wrap; gap: 24px; padding: 0 22px 22px; }
+.editor-controls { flex: 1; min-width: 320px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.editor-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.editor-row > span { width: 110px; }
+.editor label { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--text-2); }
+.editor input[type=number], .editor select { background: var(--surface); color: var(--text-1); border: 1px solid var(--border-lit); border-radius: 6px; padding: 5px 8px; }
+.editor input[type=number] { width: 64px; }
+.editor-sample { width: 287px; height: 457px; overflow: hidden; background: #fff; border-radius: 10px; }
+.editor-sample .badge { transform: scale(.45); transform-origin: top left; }
